@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Find Rhode Island College buildings, services, and addresses."
+    />
+    <title>RIC Campus Finder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <p class="eyebrow">RHODE ISLAND COLLEGE</p>
+        <h1>Campus Finder</h1>
+        <p class="intro">
+          Find a campus building, office, or service and see its address.
+        </p>
+      </header>
+
+      <section class="finder" aria-label="Find a campus location">
+        <div class="form-grid">
+          <div class="field">
+            <label for="category">1. Choose an area</label>
+            <select id="category" name="category">
+              <option value="">Select an area...</option>
+              <option value="student-services">Student services</option>
+              <option value="academics">Academics</option>
+              <option value="campus-life">Campus life</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="need">2. What do you need?</label>
+            <select id="need" name="need" disabled>
+              <option value="">Choose an area first...</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="hint" id="hint" role="status">
+          Choose an area, then select what you need to see matching places.
+        </p>
+
+        <section class="results" id="results" aria-live="polite" hidden>
+          <p class="result-label">MATCHING PLACES</p>
+          <h2 id="resultHeading"></h2>
+          <div class="result-list" id="resultList"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
